@@ -22,10 +22,19 @@ Proyecto de investigación e ingeniería de software para una plataforma de inte
 | Baúl | Custodia de secretos |
 | Baúl Inverso | Envío protegido de información secreta |
 
+| VECTOR | Editor gestual de contenido y geometría |
+| UMBRAL | Reutilización eficiente de procedimientos |
+| MOLDE | Programación por demostración |
+| FANTASMA | Diagnóstico automático de errores |
+| ECO | Aprendizaje por correcciones |
+| VELO | Uso de IA con menor exposición |
+| PULSO | Estado operativo entre dispositivos |
+| MUTACIÓN | Transformación automática de datos |
+
 ## Documentación
 
-- [Especificación funcional](docs/tecnologias.md): alcance de las trece capacidades.
+- [Especificación funcional](docs/tecnologias.md): alcance de las 21 capacidades.
 - [Arquitectura de la plataforma](docs/arquitectura.md): agentes, protocolos, interacción y seguridad.
 - [Plan de desarrollo y validación](docs/roadmap.md): prioridades, pruebas y propuestas pendientes.
 
-No se incluyen claves, tokens, datos personales ni afirmaciones de funcionamiento sin pruebas. Las denominaciones son internas y provisionales; no acreditan exclusividad, derechos sobre una marca ni originalidad frente a trabajos externos.
+No se incluyen claves, tokens, datos personales ni afirmaciones de funcionamiento sin pruebas. Todos los nombres de las tecnologías son códigos internos provisionales; la denominación formal se decidirá posteriormente. Los nombres no acreditan exclusividad, derechos sobre una marca ni originalidad frente a trabajos externos.

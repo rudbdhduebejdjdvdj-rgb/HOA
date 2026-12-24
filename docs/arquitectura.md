@@ -32,6 +32,16 @@ Descubrimiento progresivo de herramientas, inspección de esquemas y ejecución 
 
 Propuesta conceptual de estados de tarea: objetivo declarado → plan → acuerdo/permiso → asignación de recursos → ejecución → verificación → completada, suspendida o fallida. Una tarea no está completada por describir una acción; requiere evidencia apropiada. CBA limita sus efectos; TRAMA serializa conflictos; RAÍZ y RETRATO solo gestionan memoria autorizada.
 
+## Segunda ronda: integración propuesta
+
+- VECTOR combina interacción directa con PIN y ANCLA.
+- MOLDE registra demostraciones autorizadas; UMBRAL reutiliza procedimientos validados y evita llamadas innecesarias al modelo.
+- FANTASMA se conecta a eventos de diagnóstico observables, genera alertas flotantes y utiliza FOCO para priorizarlas. La detección automática no concede autoridad de reparación.
+- ECO almacena correcciones reutilizables con dependencias gestionadas por RAÍZ y RETRATO.
+- VELO minimiza los datos transferidos al modelo y se combina con Baúl y CBA.
+- PULSO sincroniza estado mínimo entre dispositivos autenticados, como extensión de PRISMA.
+- MUTACIÓN adapta esquemas y verifica transformaciones automáticamente sin ampliar permisos ni sustituir los datos originales sin autorización.
+
 ## Seguridad
 
 Separar modelo, herramientas y almacenamiento de secretos. Validación de parámetros fuera del modelo, controles de acceso, sesiones por proyecto, acciones de alto impacto confirmadas, cancelación, límites y registros sin credenciales. Tratar texto externo y resultados de herramientas como datos, no como autorizaciones. No publicar, transferir secretos o actuar en nombre de personas sin autoridad específica. No declarar implementación ni funcionamiento sin pruebas.

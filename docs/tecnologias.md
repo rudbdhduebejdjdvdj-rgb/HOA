@@ -43,6 +43,44 @@ Baúl protege secretos mediante almacenamiento cifrado, autenticación biométri
 
 Baúl Inverso protege el envío de información secreta, con destino y alcance claros. El usuario controla qué se comparte, con quién y cuándo. Cualquier expiración o revocación debe distinguir acceso futuro de información que el destinatario ya haya recibido. Evitar garantías de borrado remoto imposible.
 
+## Segunda ronda: ocho diseños seleccionados
+
+Todos los nombres son internos; su marca formal se decidirá más adelante.
+
+### VECTOR — Editor gestual de contenido y geometría
+
+Selecciona o arrastra sobre texto, imágenes y modelos 3D para expresar el cambio visualmente. Convierte el gesto en una operación semántica según el tipo de elemento y muestra una previsualización reversible. PIN y ANCLA identifican el objetivo. No modificar la fuente sin confirmación cuando el efecto sea ambiguo.
+
+### UMBRAL — Reutilización eficiente de procedimientos
+
+Detecta tareas repetidas que ya tienen un procedimiento comprobado. Ejecuta las rutas deterministas con validaciones, sin invocar innecesariamente el modelo, y vuelve al modelo cuando cambian los datos, el entorno o las condiciones. No omite autorizaciones.
+
+### MOLDE — Programación por demostración
+
+Registra voluntariamente una demostración, identifica pasos, parámetros y precondiciones, y genera una herramienta reutilizable. Permite revisar, editar y ensayar el flujo en un entorno seguro antes de activarlo. UMBRAL puede reutilizar esos procedimientos.
+
+### FANTASMA — Diagnóstico automático de errores
+
+Detecta señales de errores en sesiones y aplicaciones observables y autorizadas, incluyendo navegación integrada o conectada. Analiza contexto, síntomas, evidencia y causas posibles, y muestra una ventana flotante discreta con gravedad, explicación y acción recomendada. Prioriza alertas con FOCO, agrupa repeticiones y evita avisos falsos. Puede recopilar diagnósticos permitidos de forma automática, pero una reparación que implique cambios requiere la autorización correspondiente. No se presupone acceso universal a los errores de apps externas.
+
+### ECO — Aprendizaje por correcciones
+
+Convierte una corrección explícita en una regla o procedimiento contextual y reutilizable, con ámbito, fuente, caducidad y revisión. No requiere reentrenar el modelo. RETRATO y RAÍZ permiten ajustar o invalidar reglas derivadas.
+
+### VELO — Uso de IA con menor exposición
+
+Antes de transferir datos al modelo, aplica filtrado local, anonimización o sustitución por referencias cuando sea viable. Los valores sensibles permanecen separados y solo se usan mediante operaciones autorizadas. El usuario puede inspeccionar qué datos salen; no se promete anonimato absoluto.
+
+### PULSO — Estado operativo entre dispositivos
+
+Comparte disponibilidad, tareas autorizadas, capacidades y estados de conexión entre Mac e iPhone, sin sincronizar contenido privado innecesario. Vincula sesiones con autenticación y cifrado, y permite desconectar cada dispositivo.
+
+### MUTACIÓN — Transformación automática de datos
+
+Detecta formatos incompatibles, identifica esquemas de entrada y salida, selecciona o compone transformaciones verificables y valida el resultado antes de entregarlo. Registra procedencia y pérdida de datos, conserva el original, y pide confirmación si se requiere una conversión con pérdidas, transferencia sensible o efecto no autorizado.
+
+ELÁSTICA, VACÍO, FRACCIÓN y ENJAMBRE continúan como propuestas sin selección formal.
+
 ## Alcance
 
 No se presume que todas las APIs o capacidades propuestas estén disponibles en todos los dispositivos. Cada herramienta debe declarar sus requisitos, permisos, compatibilidad y limitaciones, y verificar sus resultados.

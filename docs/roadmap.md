@@ -30,6 +30,18 @@ Fecha de referencia: 24-12-2026. Estados: **diseño seleccionado** o **propuesta
 - RAÍZ: demostrar que una corrección invalida los derivados afectados, no los respaldados de forma independiente.
 - FOCO: cola, prioridades configurables, pausas, duplicados y explicación de decisiones; verificar que una notificación urgente no se pierde.
 
+## Hito 5 — Segunda ronda seleccionada
+
+- Probar VECTOR sobre un objeto de prueba con previsualización y deshacer.
+- MOLDE y UMBRAL: registrar una demostración autorizada y medir si puede repetirse sin llamadas innecesarias al modelo.
+- FANTASMA: provocar un error benigno en una sesión de prueba autorizada y verificar que lo detecta, lo explica y presenta una ventana flotante sin ejecutar una reparación no aprobada.
+- ECO: confirmar que las correcciones se reutilizan solo en el ámbito acordado y pueden revocarse.
+- VELO: comprobar que datos sensibles de prueba no aparecen en solicitudes, respuestas ni registros no autorizados.
+- PULSO: verificar sincronización de estado mínimo y reconexión entre dispositivos autorizados.
+- MUTACIÓN: detectar incompatibilidad de dos formatos, transformarlos automáticamente y validar el resultado; detectar conversiones con pérdida, mantener el original y bloquear efectos no autorizados.
+
+Todos los nombres son internos provisionales. ELÁSTICA, VACÍO, FRACCIÓN y ENJAMBRE continúan pendientes de selección.
+
 ## Ideas exploradas, pendientes de selección formal
 
 - **HOA Continuity / Eye / AirPointer / Touch:** utilizar el iPhone como cámara, control físico o panel táctil complementario al Mac. Permisos explícitos y conexión cifrada.
@@ -39,7 +51,7 @@ Fecha de referencia: 24-12-2026. Estados: **diseño seleccionado** o **propuesta
 
 ## Criterios de entrega
 
-Código fuente y documentación de arranque, pruebas repetibles, resultados y errores registrados, inventario de herramientas reales, estado de implementación por módulo y limitaciones claramente señaladas. Integrar una capacidad a la vez; no dar por hecho que las trece tecnologías están funcionando hasta superar sus pruebas.
+Código fuente y documentación de arranque, pruebas repetibles, resultados y errores registrados, inventario de herramientas reales, estado de implementación por módulo y limitaciones claramente señaladas. Integrar una capacidad a la vez; no dar por hecho que las 21 tecnologías están funcionando hasta superar sus pruebas.
 
 ### Fuentes técnicas para implementación
 
