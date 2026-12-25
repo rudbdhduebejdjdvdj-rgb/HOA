@@ -69,6 +69,23 @@ El diseño de la aplicación cambia según la actividad, no solamente el tema vi
 
 Área de experimentación disponible únicamente para cuentas autorizadas que reciban acceso anticipado. Permite probar innovaciones que aún no se han publicado de forma general, con etiquetas visibles de estado experimental, feedback y posibilidad de desactivar o revertir. Cada capacidad experimental se activa mediante autorización por cuenta verificada en servidor, no con una mera ocultación en la interfaz. La pertenencia al laboratorio no concede permisos extra para acceder a secretos ni ejecutar acciones sensibles. Las pruebas deben validarse antes de pasar a la versión estable.
 
+## Next Generation Interface — dirección de diseño
+
+Ocho propuestas de interacción valoradas favorablemente. Son experiencias de producto apoyadas en la arquitectura ya definida, no ocho módulos internos adicionales ni capacidades implementadas. Las puntuaciones conceptuales no constituyen resultados de evaluación.
+
+| Experiencia | Comportamiento | Sistemas de apoyo |
+|---|---|---|
+| MATTER | Las respuestas se materializan en objetos funcionales y transferibles: código, gráficos, documentos, modelos y miniapps. Permisos y procedencia acompañan cada referencia. | PIN, ANCLA, CÁPSULA, PORTAL, MUTACIÓN |
+| PARALLEL | Abrir conversaciones específicas sobre partes de un resultado sin perder el contexto principal; reincorporar resultados con referencias y revisión. | BIFURCA, RELEVO, CONTEXTO CERO |
+| EMBODY | Representar agentes como entidades interactivas dentro del espacio de trabajo; asignarles un objeto o tarea mediante interacción directa y autorización acotada. | PRESENCE, PIN, ICP, TRAMA |
+| SHIFT | Generar o adaptar controles funcionales según el objetivo y las herramientas compatibles; conservar navegación y acceso a la interfaz fija. | PORTAL, VECTOR, ANCLA, Panels, Stations |
+| LUCID | Mostrar una representación editable de objetivos, criterios y límites antes de una tarea compleja. | PACTO, Intent Mesh, CBA |
+| SYNCHRON | Permitir que persona y agentes trabajen sobre un mismo resultado con control de concurrencia, conflictos y prioridad humana. | TRAMA, REFLEX, BIFURCA, ÓRBITA |
+| ZERO | Seleccionar objetos y descubrir operaciones compatibles sin necesidad de redactar comandos; indicar consecuencias y pedir aprobación cuando proceda. | SIL, AIL, Intent Mesh |
+| GENOME | Aprender herramientas reutilizables para necesidades repetidas y, tras prueba, revisión y autorización, incorporarlas a un catálogo controlado. Evitar la modificación autónoma no aprobada del núcleo de aplicación. | MOLDE, UMBRAL, CONTRAPRUEBA, Proof Kits |
+
+**Pilares visibles propuestos:** respuestas manipulables (MATTER), agentes manipulables (EMBODY) e interfaces generativas (SHIFT). LUCID y GENOME aportan control y evolución verificable. Antes de afirmar originalidad o viabilidad completa, investigar antecedentes y realizar prototipos.
+
 ## Orden de desarrollo acordado
 
 1. MCP de Xcode funcional en iOS y macOS, integrado sin romper herramientas existentes.
