@@ -2,6 +2,10 @@
 
 **Estado: diseño seleccionado, no implementación certificada.** Actualizado el 25-12-2026. Las denominaciones y siglas públicas son provisionales y no constituyen una afirmación de exclusividad ni un estándar aprobado.
 
+## Principio de integración invisible
+
+Las 43 tecnologías y las 14 familias forman parte de la arquitectura interna. No son un menú de funciones, complementos, interruptores ni sistemas que el usuario deba seleccionar, activar o configurar. El orquestador decide automáticamente qué capacidades invocar durante cada proceso, según el contexto, las autorizaciones y los requisitos de la tarea. Las interfaces presentan el resultado y el estado inteligible del trabajo, no el inventario de componentes. Los controles de las experiencias (por ejemplo, editar un recuerdo, gestionar un espacio o autorizar una acción) siguen disponibles para la persona; la implementación y la selección de los módulos internos no se exponen como ajustes. Las excepciones de seguridad, permisos, cancelación y acceso anticipado permanecen bajo control explícito.
+
 ## 14 familias y 43 módulos
 
 | Familia (denominación pública provisional) | Módulos internos | Objetivo |
