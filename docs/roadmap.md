@@ -51,11 +51,15 @@ Todos los nombres son internos provisionales. ELÁSTICA, VACÍO, FRACCIÓN y ENJ
 
 ## Nuevas decisiones de producto
 
-Consultar [el catálogo de 14 familias y 43 módulos](producto.md). La comunidad de bots, webs y miniapps, la interfaz contextual y el laboratorio limitado a cuentas autorizadas son diseños seleccionados, pendientes de implementación y validación. Se desarrollarán después de la base estable; el acceso anticipado debe habilitarse por cuenta y revocarse desde el servidor.
+Consultar [el catálogo de 14 familias y 48 módulos](producto.md). La comunidad de bots, webs y miniapps, la interfaz contextual y el laboratorio limitado a cuentas autorizadas son diseños seleccionados, pendientes de implementación y validación. Se desarrollarán después de la base estable; el acceso anticipado debe habilitarse por cuenta y revocarse desde el servidor.
+
+## Ampliaciones experimentales seleccionadas
+
+BIFURCA, RELEVO, CICATRIZ, CONTRAPRUEBA y CONTEXTO CERO se integrarán en las familias existentes después de disponer de una base de ejecución verificable. OEP y PES son propuestas de interoperabilidad externa; definir especificaciones, versiones, seguridad, pruebas y límites antes de implementar. Lenses, Stations, Panels y Proof Kits requieren diferenciarse y probar su valor frente a extensiones existentes.
 
 ## Criterios de entrega
 
-Código fuente y documentación de arranque, pruebas repetibles, resultados y errores registrados, inventario de herramientas reales, estado de implementación por módulo y limitaciones claramente señaladas. Integrar una capacidad a la vez; no dar por hecho que las 43 tecnologías están funcionando hasta superar sus pruebas.
+Código fuente y documentación de arranque, pruebas repetibles, resultados y errores registrados, inventario de herramientas reales, estado de implementación por módulo y limitaciones claramente señaladas. Integrar una capacidad a la vez; no dar por hecho que las 48 tecnologías están funcionando hasta superar sus pruebas.
 
 ### Fuentes técnicas para implementación
 

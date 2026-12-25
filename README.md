@@ -33,7 +33,7 @@ Proyecto de investigación e ingeniería de software para una plataforma de inte
 
 ## Documentación
 
-- [Diseño de producto y familias tecnológicas](docs/producto.md): catálogo actualizado de 14 familias, 43 módulos y decisiones de experiencia.
+- [Diseño de producto y familias tecnológicas](docs/producto.md): catálogo actualizado de 14 familias, 48 módulos, extensiones externas y decisiones de experiencia.
 - [Especificación funcional inicial](docs/tecnologias.md): alcance detallado de las primeras 21 capacidades.
 - [Arquitectura de la plataforma](docs/arquitectura.md): agentes, protocolos, interacción y seguridad.
 - [Plan de desarrollo y validación](docs/roadmap.md): prioridades, pruebas y propuestas pendientes.
