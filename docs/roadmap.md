@@ -1,6 +1,6 @@
 # Plan de desarrollo y validación
 
-Fecha de referencia: 24-12-2026. Estados: **diseño seleccionado** o **propuesta pendiente**. Este repositorio no certifica el estado del código local.
+Fecha de referencia: 25-12-2026. Estados: **diseño seleccionado** o **propuesta pendiente**. Este repositorio no certifica el estado del código local.
 
 ## Hito 1 — Base ejecutable
 
@@ -49,9 +49,13 @@ Todos los nombres son internos provisionales. ELÁSTICA, VACÍO, FRACCIÓN y ENJ
 - **Living Answers:** respuestas conectadas a fuentes y actualización controlada cuando cambia la información.
 - **HOA Font MCP:** diseño y validación de glifos, métricas, espaciado y exportación TTF/OTF empleando motores como FontForge y fontTools.
 
+## Nuevas decisiones de producto
+
+Consultar [el catálogo de 14 familias y 43 módulos](producto.md). La comunidad de bots, webs y miniapps, la interfaz contextual y el laboratorio limitado a cuentas autorizadas son diseños seleccionados, pendientes de implementación y validación. Se desarrollarán después de la base estable; el acceso anticipado debe habilitarse por cuenta y revocarse desde el servidor.
+
 ## Criterios de entrega
 
-Código fuente y documentación de arranque, pruebas repetibles, resultados y errores registrados, inventario de herramientas reales, estado de implementación por módulo y limitaciones claramente señaladas. Integrar una capacidad a la vez; no dar por hecho que las 21 tecnologías están funcionando hasta superar sus pruebas.
+Código fuente y documentación de arranque, pruebas repetibles, resultados y errores registrados, inventario de herramientas reales, estado de implementación por módulo y limitaciones claramente señaladas. Integrar una capacidad a la vez; no dar por hecho que las 43 tecnologías están funcionando hasta superar sus pruebas.
 
 ### Fuentes técnicas para implementación
 

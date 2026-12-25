@@ -2,9 +2,9 @@
 
 Proyecto de investigación e ingeniería de software para una plataforma de interacción con agentes en macOS e iOS. Nombre de producto pendiente de decisión.
 
-**Estado al 24 de diciembre de 2026:** diseño y especificación del producto. Este repositorio contiene el estado de las decisiones, no una distribución de la aplicación ni una prueba de implementación. El código local debe incorporarse y verificarse por separado.
+**Estado al 25 de diciembre de 2026:** diseño y especificación del producto. Este repositorio contiene el estado de las decisiones, no una distribución de la aplicación ni una prueba de implementación. El código local debe incorporarse y verificarse por separado.
 
-## Tecnologías seleccionadas
+## Tecnologías seleccionadas inicialmente
 
 | Tecnología | Finalidad |
 |---|---|
@@ -33,8 +33,9 @@ Proyecto de investigación e ingeniería de software para una plataforma de inte
 
 ## Documentación
 
-- [Especificación funcional](docs/tecnologias.md): alcance de las 21 capacidades.
+- [Diseño de producto y familias tecnológicas](docs/producto.md): catálogo actualizado de 14 familias, 43 módulos y decisiones de experiencia.
+- [Especificación funcional inicial](docs/tecnologias.md): alcance detallado de las primeras 21 capacidades.
 - [Arquitectura de la plataforma](docs/arquitectura.md): agentes, protocolos, interacción y seguridad.
 - [Plan de desarrollo y validación](docs/roadmap.md): prioridades, pruebas y propuestas pendientes.
 
-No se incluyen claves, tokens, datos personales ni afirmaciones de funcionamiento sin pruebas. Todos los nombres de las tecnologías son códigos internos provisionales; la denominación formal se decidirá posteriormente. Los nombres no acreditan exclusividad, derechos sobre una marca ni originalidad frente a trabajos externos.
+No se incluyen claves, tokens, datos personales ni afirmaciones de funcionamiento sin pruebas. Los nombres internos y las denominaciones públicas propuestas siguen siendo provisionales. Los nombres no acreditan exclusividad, derechos sobre una marca ni originalidad frente a trabajos externos.
